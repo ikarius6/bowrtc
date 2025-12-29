@@ -1,0 +1,25 @@
+{
+  "name": "bow",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/react": "^4.2.0",
+    "@heroicons/react": "^2.2.0",
+    "@tailwindcss/vite": "^4.0.8",
+    "astro": "^5.3.1",
+    "mediasoup-client": "^3.8.2",
+    "react-dom": "^19.0.0",
+    "socket.io-client": "^4.8.1"
+  },
+  "devDependencies": {
+    "@astrojs/tailwind": "^6.0.0",
+    "flowbite": "^3.1.2",
+    "tailwindcss": "^3"
+  }
+}

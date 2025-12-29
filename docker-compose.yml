@@ -1,0 +1,31 @@
+services:
+  bow_server:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    ports:
+      # Main server port
+      - "3000:3000"
+      # MediaSoup media ports range
+      - "10000-10100:10000-10100/udp"
+    env_file:
+      - ./server/.env
+    networks:
+      - app-network
+
+  bow_client:
+    build:
+      context: ./client
+      dockerfile: Dockerfile
+    ports:
+      - "4321:4321"
+    depends_on:
+      - bow_server
+    env_file:
+      - ./client/.env.development
+    networks:
+      - app-network                 
+
+networks:
+  app-network:
+    driver: bridge
